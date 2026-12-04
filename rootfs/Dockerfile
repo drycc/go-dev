@@ -35,12 +35,6 @@ RUN export DEBIAN_FRONTEND=noninteractive \
     zip \
     shellcheck \
     etcd-server \
-  && UPX_VERSION=5.0.2 \
-  && OS_ARCH=$(dpkg --print-architecture) \
-  && wget https://github.com/upx/upx/releases/download/v${UPX_VERSION}/upx-${UPX_VERSION}-${OS_ARCH}_linux.tar.xz \
-  && tar -Jxvf upx-${UPX_VERSION}-${OS_ARCH}_linux.tar.xz \
-  && cp upx-${UPX_VERSION}-${OS_ARCH}_linux/upx /usr/local/bin \
-  && rm -rf upx-${UPX_VERSION}-${OS_ARCH}_linux* \
   && install-stack go $GO_VERSION && . init-stack \
   && curl -o /usr/local/bin/kubectl \
     -L "https://dl.k8s.io/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/$(dpkg --print-architecture)/kubectl" \

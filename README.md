@@ -31,7 +31,6 @@ creating [issues][] and submitting [pull requests][].
 * [shyaml][]: YAML access from the command line
 * [test-cover.sh][]: test coverage for multiple Go packages
 * [unzip][]: list, test, and extract files from ZIP archives
-* [upx][]: executable packer
 * [vim][]: text editor
 
 ## Usage
@@ -82,6 +81,5 @@ The latest registry.drycc.cc/drycc/go-dev Container image is available at:
 [shyaml]: https://github.com/0k/shyaml
 [test-cover.sh]: https://github.com/drycc/go-dev/tree/main/rootfs/usr/local/bin/test-cover.sh
 [unzip]: https://linux.die.net/man/1/unzip
-[upx]: http://upx.sourceforge.net/
 [vim]: http://www.vim.org/
 [ruby]: https://www.ruby-lang.org/
