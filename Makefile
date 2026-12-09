@@ -1,5 +1,4 @@
 VERSION ?= $(shell git describe --tags --exact-match 2>/dev/null || echo latest)
-DEV_REGISTRY ?= registry.drycc.cc
 IMAGE_PREFIX ?= drycc
 IMAGE := ${DEV_REGISTRY}/${IMAGE_PREFIX}/go-dev:${VERSION}
 PLATFORM ?= linux/amd64,linux/arm64
@@ -17,7 +16,7 @@ info:
 	@echo "IMAGE:    ${IMAGE}"
 
 build:
-	podman build --build-arg CODENAME=${CODENAME} -t ${IMAGE} rootfs
+	podman build --build-arg CODENAME=${CODENAME} --build-arg DEV_REGISTRY=${DEV_REGISTRY} -t ${IMAGE} rootfs
 
 push: build
 	podman push ${IMAGE}

@@ -1,5 +1,6 @@
 ARG CODENAME
-FROM registry.drycc.cc/drycc/base:${CODENAME}
+ARG DEV_REGISTRY
+FROM ${DEV_REGISTRY}/drycc/base:${CODENAME}
 
 LABEL name="drycc-go-dev"
 
